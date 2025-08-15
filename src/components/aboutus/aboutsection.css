@@ -1,0 +1,15 @@
+.container h1{
+    color:#9561fb ;
+    font-size: 60px;
+}
+.container h1:hover{
+    border-radius: 20px;
+    border: 2px solid #000;
+    width: 30%;
+    background-color: blueviolet;
+    color: #fff;
+    transition: 0.5s;
+    margin:auto ;
+    padding:20px ;
+    cursor: pointer;
+}
