@@ -61,7 +61,7 @@ export default function Footer() {
               </p>
               <p>
                 <FaPhone style={{ ...iconStyle, color: "#25D366" }} />{" "}
-                <span style={{ fontSize: "1.1rem" }}>01144280427</span>
+                <span style={{ fontSize: "1.1rem" }}>01100665191</span>
               </p>
             </div>
             <div className="d-flex gap-3 mt-3">

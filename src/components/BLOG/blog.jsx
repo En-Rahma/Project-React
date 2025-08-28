@@ -7,7 +7,7 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 import 'swiper/css/navigation';
 import image from "../image/slider1.jpeg";
-import "../Blog/blog.css";
+import "./blog.css";
 
 export default function Blog() {
     const [swiperRef, setSwiperRef] = useState(null);
